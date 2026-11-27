@@ -4,720 +4,703 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
 <title>VM Traders | Paints & Colours</title>
-
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
 
 <style>
+:root {
+  --purple: #6941c6;
+  --pink: #ed5a9b;
+  --orange: #ff9b45;
+  --cream: #fffaf4;
+  --ink: #202039;
+}
 * {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    font-family: 'Poppins', sans-serif;
-    scroll-behavior: smooth;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
 }
-
 body {
-    background: #fffdf8;
-    color: #292438;
+  font-family: "DM Sans", sans-serif;
+  background: var(--cream);
+  color: var(--ink);
 }
+a { text-decoration: none; color: inherit; }
 
-
+.topbar {
+  background: #28213d;
+  color: white;
+  text-align: center;
+  padding: 11px;
+}
+.topbar strong { color: #ffd37b; }
 
 header {
-    background: white;
-    padding: 18px 7%;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 15px;
-    box-shadow: 0 3px 15px #ddd;
-    position: sticky;
-    top: 0;
-    z-index: 100;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(255,255,255,.96);
+  box-shadow: 0 4px 20px #ddd;
 }
-
+.nav {
+  max-width: 1200px;
+  margin: auto;
+  padding: 17px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 15px;
+}
 .logo {
-    font-size: 27px;
-    font-weight: 800;
-    color: #7139b5;
+  font-size: 27px;
+  font-weight: 800;
+  color: var(--purple);
 }
-
-.logo span {
-    color: #f28b32;
-}
-
+.logo span { color: var(--orange); }
 nav {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 20px;
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
 }
-
 nav a {
-    text-decoration: none;
-    color: #333;
-    font-weight: 500;
+  font-weight: 700;
+  font-size: 14px;
 }
-
-nav a:hover {
-    color: #e76b28;
-}
-
-
-
-.hero {
-    min-height: 550px;
-    display: flex;
-    align-items: center;
-    padding: 70px 8%;
-    background:
-    linear-gradient(90deg, rgba(30,20,50,.85), rgba(30,20,50,.25)),
-    url('https://images.unsplash.com/photo-1562259949-e8e7689d7828?w=1600')
-    center/cover;
-    color: white;
-}
-
-.hero-content {
-    max-width: 650px;
-}
-
-.hero h1 {
-    font-size: clamp(38px, 6vw, 65px);
-    line-height: 1.2;
-    margin-bottom: 20px;
-}
-
-.hero h1 span {
-    color: #ffd166;
-}
-
-.hero p {
-    font-size: 17px;
-    line-height: 1.8;
-    margin-bottom: 25px;
-}
+nav a:hover { color: var(--pink); }
 
 .btn {
-    display: inline-block;
-    background: #ff8a36;
-    color: white;
-    padding: 13px 27px;
-    border-radius: 30px;
-    text-decoration: none;
-    border: none;
-    cursor: pointer;
-    font-size: 15px;
-    font-weight: 600;
-    transition: .3s;
+  display: inline-block;
+  padding: 13px 23px;
+  border-radius: 30px;
+  color: white;
+  background: linear-gradient(110deg,var(--purple),var(--pink));
+  font-weight: 800;
+  border: none;
+  cursor: pointer;
+  transition: .3s;
 }
-
 .btn:hover {
-    background: #7139b5;
-    transform: translateY(-3px);
+  transform: translateY(-4px);
+  box-shadow: 0 10px 25px #c9a7ed;
 }
 
-
+.hero {
+  min-height: 600px;
+  display: flex;
+  align-items: center;
+  color: white;
+  background:
+  linear-gradient(90deg,rgba(28,20,48,.9),rgba(28,20,48,.35)),
+  url("https://images.unsplash.com/photo-1562259949-e8e7689d7828?w=1800")
+  center/cover;
+}
+.hero-inner {
+  max-width: 1200px;
+  margin: auto;
+  padding: 80px 25px;
+}
+.hero h1 {
+  font-family: "Playfair Display",serif;
+  font-size: clamp(43px,7vw,75px);
+  line-height: 1.1;
+  margin: 25px 0;
+}
+.hero h1 span { color: #ffd27b; }
+.hero p {
+  max-width: 570px;
+  line-height: 1.8;
+  margin-bottom: 28px;
+}
+.hero .btn { margin: 5px; }
 
 .offer {
-    padding: 35px 15px;
-    text-align: center;
-    background: linear-gradient(120deg,#7139b5,#ed4f83,#ff9d42);
-    color: white;
+  text-align: center;
+  color: white;
+  padding: 28px 15px;
+  background: linear-gradient(100deg,#6941c6,#ed5a9b,#ff9845);
 }
-
 .offer h2 {
-    font-size: 32px;
+  font-size: clamp(22px,4vw,35px);
+  animation: glow 2s infinite alternate;
 }
-
-.offer p {
-    margin-top: 8px;
-}
-
-
+.offer p { margin-top: 8px; }
 
 .section {
-    padding: 70px 8%;
+  max-width: 1200px;
+  margin: auto;
+  padding: 80px 24px;
 }
-
+.section-head {
+  text-align: center;
+  margin-bottom: 40px;
+}
+.kicker {
+  color: var(--pink);
+  font-weight: 800;
+  letter-spacing: 3px;
+  font-size: 12px;
+}
 .section-title {
-    text-align: center;
-    font-size: 34px;
-    margin-bottom: 12px;
-    color: #7139b5;
+  font-family: "Playfair Display",serif;
+  font-size: clamp(30px,4vw,45px);
+  margin: 12px 0;
 }
+.section-sub { color: #777; }
 
-.subtitle {
-    text-align: center;
-    color: #777;
-    margin-bottom: 40px;
+.category-grid,.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(225px,1fr));
+  gap: 23px;
 }
-
-
-
-.categories {
-    display: grid;
-    grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
-    gap: 25px;
+.category-card,.product-card {
+  background: white;
+  border-radius: 22px;
+  overflow: hidden;
+  box-shadow: 0 12px 35px rgba(54,34,91,.1);
+  transition: .35s;
 }
-
-.category {
-    background: white;
-    border-radius: 18px;
-    overflow: hidden;
-    box-shadow: 0 5px 20px #ddd;
-    transition: .3s;
-    text-align: center;
+.category-card:hover,.product-card:hover {
+  transform: translateY(-9px);
+  box-shadow: 0 20px 40px #d9c9ee;
 }
-
-.category:hover {
-    transform: translateY(-8px);
+.image-wrap {
+  height: 195px;
+  overflow: hidden;
 }
-
-.category img {
-    width: 100%;
-    height: 190px;
-    object-fit: cover;
+.image-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: .5s;
 }
-
-.category h3 {
-    padding: 15px 10px 5px;
-    color: #7139b5;
+.category-card:hover img,.product-card:hover img {
+  transform: scale(1.1);
 }
-
-.category p {
-    padding: 5px 15px 20px;
-    font-size: 13px;
-    color: #777;
+.card-copy { padding: 20px; }
+.card-copy h3 {
+  color: #49325f;
+  margin-bottom: 9px;
 }
-
-
-
-.search-box {
-    display: block;
-    width: 100%;
-    max-width: 450px;
-    padding: 14px 20px;
-    border: 2px solid #e6d5fa;
-    border-radius: 30px;
-    margin: 0 auto 35px;
-    outline: none;
-    font-size: 15px;
+.card-copy p {
+  color: #777;
+  font-size: 14px;
+  line-height: 1.7;
 }
+.product-card .card-copy { text-align: center; }
+.product-card .btn { margin-top: 16px; }
 
-.search-box:focus {
-    border-color: #7139b5;
+.products-area {
+  background: linear-gradient(180deg,#f7f1ff,#fffaf4);
 }
-
-
-
-.products {
-    display: grid;
-    grid-template-columns: repeat(auto-fit,minmax(240px,1fr));
-    gap: 25px;
+.search-row {
+  text-align: center;
+  margin-bottom: 30px;
 }
-
-.product {
-    background: white;
-    border-radius: 18px;
-    overflow: hidden;
-    box-shadow: 0 5px 20px #e6dfee;
-    text-align: center;
-    padding-bottom: 22px;
-    transition: .3s;
+.search {
+  width: min(100%,480px);
+  padding: 15px 22px;
+  border: 1px solid #ded2ef;
+  border-radius: 30px;
+  outline: none;
 }
-
-.product:hover {
-    transform: translateY(-6px);
-}
-
-.product img {
-    width: 100%;
-    height: 210px;
-    object-fit: cover;
-}
-
-.product h3 {
-    margin: 15px 0 8px;
-    color: #7139b5;
-}
-
-.product p {
-    color: #777;
-    font-size: 14px;
-    margin-bottom: 15px;
-}
-
-
+.search:focus { border-color: var(--purple); }
 
 .delivery {
-    padding: 55px 20px;
-    background: #fff0dc;
-    text-align: center;
+  text-align: center;
+  padding: 60px 20px;
+  background: #fff0df;
 }
-
+.delivery-icon {
+  font-size: 48px;
+  animation: truck 2s infinite;
+}
 .delivery h2 {
-    color: #d76a21;
-    font-size: 30px;
-    margin-bottom: 15px;
+  color: #b95e22;
+  font-family: "Playfair Display",serif;
+  font-size: 38px;
+  margin: 12px;
 }
-
 .delivery p {
-    line-height: 1.8;
+  color: #795d4c;
+  line-height: 1.8;
+}
+.benefits {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin-top: 25px;
+}
+.benefits span {
+  background: white;
+  border-radius: 30px;
+  padding: 12px 18px;
+  font-weight: 700;
 }
 
-
-
-.about {
-    background: #f5efff;
-    text-align: center;
+.about-box {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 35px;
+  align-items: center;
 }
-
-.about p {
-    max-width: 750px;
-    margin: auto;
-    line-height: 2;
-    color: #555;
+.about-art {
+  min-height: 350px;
+  border-radius: 25px;
+  background:
+  url("https://images.unsplash.com/photo-1511818966892-d7d671e672a2?w=1000")
+  center/cover;
 }
-
-
-
-.contact {
-    background: #fff;
-    text-align: center;
+.about-copy p {
+  color: #777;
+  line-height: 1.9;
+  margin: 20px 0;
 }
-
-.contact-info {
-    max-width: 650px;
-    margin: auto;
-    background: #fff9f1;
-    padding: 30px;
-    border-radius: 20px;
-    line-height: 2.4;
-    box-shadow: 0 5px 20px #eee;
+.palette {
+  display: flex;
+  gap: 12px;
+  margin-top: 20px;
 }
-
-.contact-info a {
-    color: #7139b5;
-    text-decoration: none;
-    font-weight: 600;
+.swatch {
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  transition: .3s;
 }
+.swatch:hover { transform: scale(1.3); }
 
-
-
+.contact-section {
+  background: #29213d;
+  color: white;
+}
+.contact-inner {
+  max-width: 1200px;
+  margin: auto;
+  padding: 80px 24px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 35px;
+  align-items: center;
+}
+.contact-section .section-title { color: white; }
+.contact-card {
+  background: rgba(255,255,255,.09);
+  padding: 28px;
+  border-radius: 22px;
+  line-height: 2.2;
+  margin-top: 25px;
+}
+.contact-card a { color: #ffd27b; }
 .map {
-    width: 100%;
-    height: 350px;
-    border: 0;
-    border-radius: 18px;
-    margin-top: 25px;
+  width: 100%;
+  height: 330px;
+  border: none;
+  border-radius: 20px;
 }
-
-
-
-footer {
-    background: #29213b;
-    color: white;
-    text-align: center;
-    padding: 30px 15px;
-    line-height: 2;
+.contact-actions {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 15px;
 }
-
-footer span {
-    color: #ffb454;
-}
-
-
-
 .whatsapp {
-    position: fixed;
-    bottom: 22px;
-    right: 22px;
-    background: #25d366;
-    color: white;
-    text-decoration: none;
-    padding: 14px 20px;
-    border-radius: 40px;
-    font-weight: bold;
-    box-shadow: 0 5px 15px #aaa;
-    z-index: 200;
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  z-index: 200;
+  background: #20c96b;
+  color: white;
+  padding: 15px 20px;
+  border-radius: 30px;
+  font-weight: 800;
+  box-shadow: 0 8px 20px #aaa;
+}
+footer {
+  background: #201a30;
+  color: white;
+  text-align: center;
+  padding: 30px;
+  line-height: 2;
+}
+footer strong {
+  color: #ffd27b;
+  font-size: 23px;
 }
 
+.reveal {
+  opacity: 0;
+  transform: translateY(25px);
+  transition: .7s;
+}
+.reveal.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+@keyframes glow {
+  from { text-shadow: 0 0 2px white; }
+  to { text-shadow: 0 0 15px white; }
+}
+@keyframes truck {
+  0%,100% { transform: translateX(-5px); }
+  50% { transform: translateX(5px); }
+}
 
-
-@media(max-width:600px) {
-
-    header {
-        justify-content: center;
-        text-align: center;
-    }
-
-    nav {
-        justify-content: center;
-        gap: 12px;
-    }
-
-    nav a {
-        font-size: 13px;
-    }
-
-    .hero {
-        min-height: 450px;
-        padding: 50px 7%;
-    }
-
-    .section {
-        padding: 50px 6%;
-    }
-
-    .section-title {
-        font-size: 27px;
-    }
+@media(max-width:760px) {
+  .nav { justify-content: center; }
+  nav { justify-content: center; gap: 13px; }
+  .hero { min-height: 520px; }
+  .about-box,.contact-inner { grid-template-columns: 1fr; }
+  .about-art { min-height: 250px; }
 }
 </style>
 </head>
 
 <body>
 
-
+<div class="topbar">
+  🎉 <strong>UP TO 30% OFF</strong> on selected paints · Free Home Delivery
+</div>
 
 <header>
-    <div class="logo">VM <span>TRADERS</span> 🎨</div>
-
+  <div class="nav">
+    <a href="#home" class="logo">VM <span>TRADERS</span></a>
     <nav>
-        <a href="#home">Home</a>
-        <a href="#categories">Categories</a>
-        <a href="#products">Products</a>
-        <a href="#about">About</a>
-        <a href="#contact">Contact</a>
+      <a href="#home">Home</a>
+      <a href="#categories">Categories</a>
+      <a href="#products">Products</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
     </nav>
+  </div>
 </header>
 
-
+<main>
 
 <section class="hero" id="home">
-
-    <div class="hero-content">
-
-        <h1>
-            Add Colours To Your
-            <span>Beautiful World!</span>
-        </h1>
-
-        <p>
-            Welcome to VM Traders!
-            Your trusted destination for quality paints,
-            beautiful colours and home painting solutions.
-        </p>
-
-        <a href="#products" class="btn">
-            Explore Our Paints →
-        </a>
-
-    </div>
-
+  <div class="hero-inner">
+    <p>🎨 YOUR NEIGHBOURHOOD PAINT STORE</p>
+    <h1>Bring Your Walls<br><span>To Life With Colour.</span></h1>
+    <p>Welcome to VM Traders! Explore beautiful paint solutions for your home, office and every special space.</p>
+    <a href="#products" class="btn">Explore Our Paints →</a>
+    <a href="#contact" class="btn">Contact Us</a>
+  </div>
 </section>
-
 
 <section class="offer">
-
-    <h2>🎉 UP TO 30% OFF 🎉</h2>
-
-    <p>
-        Special Offers on Selected Paint Products!
-        Make Your Home More Beautiful.
-    </p>
-
+  <h2>✨ COLOUR YOUR HOME FOR LESS — UP TO 30% OFF ✨</h2>
+  <p>Ask us about current offers on selected paint products!</p>
 </section>
-
-
 
 <section class="section" id="categories">
+  <div class="section-head">
+    <div class="kicker">FIND YOUR PERFECT FINISH</div>
+    <h2 class="section-title">Explore Paint Categories</h2>
+    <p class="section-sub">The right solution for every surface.</p>
+  </div>
 
-    <h2 class="section-title">
-        Our Paint Categories 🎨
-    </h2>
+  <div class="category-grid">
 
-    <p class="subtitle">
-        Find the perfect paint for every surface.
-    </p>
+    <article class="category-card reveal">
+      <div class="image-wrap">
+        <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=800" alt="Interior paint">
+      </div>
+      <div class="card-copy">
+        <h3>Interior Paints</h3>
+        <p>Beautiful colours for indoor walls and living spaces.</p>
+      </div>
+    </article>
 
-    <div class="categories">
+    <article class="category-card reveal">
+      <div class="image-wrap">
+        <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=800" alt="Exterior paint">
+      </div>
+      <div class="card-copy">
+        <h3>Exterior Paints</h3>
+        <p>Give your home's outside a fresh look.</p>
+      </div>
+    </article>
 
-        <div class="category">
-            <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=600" alt="Interior Paint">
-            <h3>Interior Paints</h3>
-            <p>Beautiful colours for your indoor walls.</p>
-        </div>
+    <article class="category-card reveal">
+      <div class="image-wrap">
+        <img src="https://images.unsplash.com/photo-1562259949-e8e7689d7828?w=800" alt="Waterproof paint">
+      </div>
+      <div class="card-copy">
+        <h3>Waterproof Paints</h3>
+        <p>Explore moisture-protection paint solutions.</p>
+      </div>
+    </article>
 
-        <div class="category">
-            <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=600" alt="Exterior Paint">
-            <h3>Exterior Paints</h3>
-            <p>Give your exterior walls a fresh look.</p>
-        </div>
+    <article class="category-card reveal">
+      <div class="image-wrap">
+        <img src="https://images.unsplash.com/photo-1530124566582-a618bc2615dc?w=800" alt="Wood and metal">
+      </div>
+      <div class="card-copy">
+        <h3>Wood &amp; Metal</h3>
+        <p>Finishing options for wood and metal surfaces.</p>
+      </div>
+    </article>
 
-        <div class="category">
-            <img src="https://images.unsplash.com/photo-1562259949-e8e7689d7828?w=600" alt="Waterproof Paint">
-            <h3>Waterproof Paints</h3>
-            <p>Paint solutions for moisture protection.</p>
-        </div>
+    <article class="category-card reveal">
+      <div class="image-wrap">
+        <img src="https://images.unsplash.com/photo-1562664377-709f2c337eb2?w=800" alt="Texture paint">
+      </div>
+      <div class="card-copy">
+        <h3>Texture Paints</h3>
+        <p>Add decorative style to your walls.</p>
+      </div>
+    </article>
 
-        <div class="category">
-            <img src="https://images.unsplash.com/photo-1530124566582-a618bc2615dc?w=600" alt="Wood and Metal">
-            <h3>Wood & Metal</h3>
-            <p>Finishes for wood and metal surfaces.</p>
-        </div>
+    <article class="category-card reveal">
+      <div class="image-wrap">
+        <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=800" alt="Wall putty">
+      </div>
+      <div class="card-copy">
+        <h3>Wall Putty</h3>
+        <p>Prepare walls for a smooth finish.</p>
+      </div>
+    </article>
 
-        <div class="category">
-            <img src="https://images.unsplash.com/photo-1562664377-709f2c337eb2?w=600" alt="Texture Paint">
-            <h3>Texture Paints</h3>
-            <p>Creative textures for stylish walls.</p>
-        </div>
+    <article class="category-card reveal">
+      <div class="image-wrap">
+        <img src="https://images.unsplash.com/photo-1519710164239-da123dc03ef4?w=800" alt="Primer">
+      </div>
+      <div class="card-copy">
+        <h3>Primer</h3>
+        <p>Prepare surfaces before applying paint.</p>
+      </div>
+    </article>
 
-        <div class="category">
-            <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=600" alt="Wall Putty">
-            <h3>Wall Putty</h3>
-            <p>Prepare your walls for a smooth finish.</p>
-        </div>
-
-        <div class="category">
-            <img src="https://images.unsplash.com/photo-1519710164239-da123dc03ef4?w=600" alt="Primer">
-            <h3>Primer</h3>
-            <p>Prepare surfaces before painting.</p>
-        </div>
-
-    </div>
-
+  </div>
 </section>
 
+<div class="products-area" id="products">
+<section class="section">
 
+  <div class="section-head">
+    <div class="kicker">BROWSE OUR RANGE</div>
+    <h2 class="section-title">Paints For Every Project</h2>
+    <p class="section-sub">Choose your paint category and enquire with us.</p>
+  </div>
 
-<section class="section" id="products">
+  <div class="search-row">
+    <input class="search" id="search" type="search" placeholder="🔎 Search paint categories...">
+  </div>
 
-    <h2 class="section-title">
-        Explore Our Products 🛍️
-    </h2>
+  <div class="product-grid">
 
-    <p class="subtitle">
-        Quality paint solutions for every project.
-    </p>
+    <article class="product-card reveal" data-name="interior paint">
+      <div class="image-wrap">
+        <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=800" alt="Interior paint">
+      </div>
+      <div class="card-copy">
+        <h3>Interior Paint</h3>
+        <p>Fresh colours for beautiful indoor spaces.</p>
+        <button class="btn" onclick="order('Interior Paint')">Enquire Now</button>
+      </div>
+    </article>
 
-    <input
-        type="text"
-        class="search-box"
-        id="search"
-        placeholder="🔍 Search paint categories..."
-        oninput="searchProducts()"
-    >
+    <article class="product-card reveal" data-name="exterior paint">
+      <div class="image-wrap">
+        <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=800" alt="Exterior paint">
+      </div>
+      <div class="card-copy">
+        <h3>Exterior Paint</h3>
+        <p>Beautiful finishes for your home's exterior.</p>
+        <button class="btn" onclick="order('Exterior Paint')">Enquire Now</button>
+      </div>
+    </article>
 
-    <div class="products" id="productList">
+    <article class="product-card reveal" data-name="waterproof paint">
+      <div class="image-wrap">
+        <img src="https://images.unsplash.com/photo-1562259949-e8e7689d7828?w=800" alt="Waterproof paint">
+      </div>
+      <div class="card-copy">
+        <h3>Waterproof Paint</h3>
+        <p>Explore moisture-protection options.</p>
+        <button class="btn" onclick="order('Waterproof Paint')">Enquire Now</button>
+      </div>
+    </article>
 
-        <div class="product">
-            <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=600" alt="Interior">
-            <h3>Interior Paint</h3>
-            <p>Beautiful indoor wall colours.</p>
-            <button class="btn" onclick="order('Interior Paint')">Enquire Now</button>
-        </div>
+    <article class="product-card reveal" data-name="wood metal paint">
+      <div class="image-wrap">
+        <img src="https://images.unsplash.com/photo-1530124566582-a618bc2615dc?w=800" alt="Wood and metal paint">
+      </div>
+      <div class="card-copy">
+        <h3>Wood &amp; Metal Paint</h3>
+        <p>Finishing options for different surfaces.</p>
+        <button class="btn" onclick="order('Wood and Metal Paint')">Enquire Now</button>
+      </div>
+    </article>
 
-        <div class="product">
-            <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=600" alt="Exterior">
-            <h3>Exterior Paint</h3>
-            <p>Fresh and attractive exterior finishes.</p>
-            <button class="btn" onclick="order('Exterior Paint')">Enquire Now</button>
-        </div>
+    <article class="product-card reveal" data-name="texture paint">
+      <div class="image-wrap">
+        <img src="https://images.unsplash.com/photo-1562664377-709f2c337eb2?w=800" alt="Texture paint">
+      </div>
+      <div class="card-copy">
+        <h3>Texture Paint</h3>
+        <p>Create a beautiful decorative wall finish.</p>
+        <button class="btn" onclick="order('Texture Paint')">Enquire Now</button>
+      </div>
+    </article>
 
-        <div class="product">
-            <img src="https://images.unsplash.com/photo-1562259949-e8e7689d7828?w=600" alt="Waterproof">
-            <h3>Waterproof Paint</h3>
-            <p>Solutions for moisture protection.</p>
-            <button class="btn" onclick="order('Waterproof Paint')">Enquire Now</button>
-        </div>
+    <article class="product-card reveal" data-name="putty wall putty">
+      <div class="image-wrap">
+        <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=800" alt="Wall putty">
+      </div>
+      <div class="card-copy">
+        <h3>Wall Putty</h3>
+        <p>Get your walls ready for painting.</p>
+        <button class="btn" onclick="order('Wall Putty')">Enquire Now</button>
+      </div>
+    </article>
 
-        <div class="product">
-            <img src="https://images.unsplash.com/photo-1530124566582-a618bc2615dc?w=600" alt="Wood Metal">
-            <h3>Wood & Metal Paint</h3>
-            <p>Paints for wood and metal surfaces.</p>
-            <button class="btn" onclick="order('Wood & Metal Paint')">Enquire Now</button>
-        </div>
+    <article class="product-card reveal" data-name="primer">
+      <div class="image-wrap">
+        <img src="https://images.unsplash.com/photo-1519710164239-da123dc03ef4?w=800" alt="Primer">
+      </div>
+      <div class="card-copy">
+        <h3>Primer</h3>
+        <p>Prepare surfaces for the finishing coat.</p>
+        <button class="btn" onclick="order('Primer')">Enquire Now</button>
+      </div>
+    </article>
 
-        <div class="product">
-            <img src="https://images.unsplash.com/photo-1562664377-709f2c337eb2?w=600" alt="Texture">
-            <h3>Texture Paint</h3>
-            <p>Stylish and creative wall designs.</p>
-            <button class="btn" onclick="order('Texture Paint')">Enquire Now</button>
-        </div>
-
-        <div class="product">
-            <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=600" alt="Putty">
-            <h3>Wall Putty</h3>
-            <p>Smooth wall preparation solutions.</p>
-            <button class="btn" onclick="order('Wall Putty')">Enquire Now</button>
-        </div>
-
-        <div class="product">
-            <img src="https://images.unsplash.com/photo-1519710164239-da123dc03ef4?w=600" alt="Primer">
-            <h3>Primer</h3>
-            <p>Prepare surfaces for painting.</p>
-            <button class="btn" onclick="order('Primer')">Enquire Now</button>
-        </div>
-
-    </div>
-
+  </div>
+  <p id="noResults" style="display:none;text-align:center;margin-top:20px;">No matching products found.</p>
 </section>
-
-
+</div>
 
 <section class="delivery">
-
-    <h2>🚚 FREE HOME DELIVERY</h2>
-
-    <p>
-        Get your favourite paints delivered to your doorstep!
-        <br>
-        Contact VM Traders for delivery details.
-    </p>
-
+  <div class="delivery-icon">🚚</div>
+  <h2>Free Home Delivery</h2>
+  <p>Get your favourite paints delivered to your doorstep.<br>
+  Contact us to confirm delivery availability in your area.</p>
+  <div class="benefits">
+    <span>🎨 Paint Categories</span>
+    <span>🎉 Up to 30% Offers</span>
+    <span>📞 Friendly Enquiry</span>
+  </div>
 </section>
 
+<section class="section" id="about">
+  <div class="about-box">
+    <div class="about-art reveal"></div>
 
-
-<section class="section about" id="about">
-
-    <h2 class="section-title">
-        About VM Traders 💜
-    </h2>
-
-    <p>
-        VM Traders is your destination for paint products
-        and beautiful colour solutions. We offer different
-        categories of paints including interior, exterior,
-        waterproof, wood and metal, texture, putty and primer.
-        Contact us to explore our products and special offers.
-    </p>
-
+    <div class="about-copy reveal">
+      <div class="kicker">ABOUT OUR SHOP</div>
+      <h2 class="section-title">Every Colour Has A Story.</h2>
+      <p>VM Traders is your destination for paint products and colour solutions in Devakottai. Explore interior, exterior, waterproof, wood and metal, texture, putty and primer categories.</p>
+      <strong>Pick a colour. Imagine a space. Make it yours.</strong>
+      <div class="palette">
+        <span class="swatch" style="background:#f28b82"></span>
+        <span class="swatch" style="background:#f6c85f"></span>
+        <span class="swatch" style="background:#78b9a5"></span>
+        <span class="swatch" style="background:#6e80c9"></span>
+        <span class="swatch" style="background:#a47ac2"></span>
+        <span class="swatch" style="background:#e78bb4"></span>
+        <span class="swatch" style="background:#d58b55"></span>
+      </div>
+    </div>
+  </div>
 </section>
 
+<section class="contact-section" id="contact">
+  <div class="contact-inner">
 
+    <div>
+      <div class="kicker" style="color:#ffc879">LET'S TALK COLOURS</div>
+      <h2 class="section-title">Visit VM Traders</h2>
 
-<section class="section contact" id="contact">
-
-    <h2 class="section-title">
-        Contact Us 📞
-    </h2>
-
-    <p class="subtitle">
-        We are happy to help you choose your colours!
-    </p>
-
-    <div class="contact-info">
-
+      <div class="contact-card">
         <h3>🎨 VM TRADERS</h3>
+        <p>📍 Thiruppatur Road, Devakottai</p>
+        <p>📞 <a href="tel:9442046807">9442046807</a></p>
+        <p>🚚 Free Home Delivery</p>
+        <p>🎉 Up to 30% Offers</p>
 
-        <p>
-            📍 Address:
-            Thiruppatur Road, Devakottai
-        </p>
-
-        <p>
-            📞 Phone:
-            <a href="tel:9442046807">
-                9442046807
-            </a>
-        </p>
-
-        <p>
-            🚚 Free Home Delivery
-        </p>
-
-        <p>
-            🎉 Up to 30% Offers
-        </p>
-
-        <br>
-
-        <a class="btn"
-        href="https://www.google.com/maps/search/?api=1&query=Thiruppatur+Road%2C+Devakottai%2C+Tamil+Nadu%2C+India"
-        target="_blank">
-            📍 Get Directions
-        </a>
-
-        <br><br>
-
-        <iframe
-            class="map"
-            src="https://maps.google.com/maps?q=Thiruppatur%20Road%2C%20Devakottai%2C%20Tamil%20Nadu&t=&z=14&ie=UTF8&iwloc=&output=embed"
-            loading="lazy"
-            allowfullscreen>
-        </iframe>
-
+        <div class="contact-actions">
+          <a class="btn" href="tel:9442046807">Call Now</a>
+          <a class="btn" style="background:#20b968"
+          href="https://wa.me/919442046807"
+          target="_blank" rel="noopener">WhatsApp Us</a>
+        </div>
+      </div>
     </div>
 
+    <div>
+      <iframe class="map"
+        title="VM Traders location map"
+        src="https://maps.google.com/maps?q=Thiruppatur%20Road%2C%20Devakottai%2C%20Tamil%20Nadu&t=&z=14&output=embed"
+        loading="lazy">
+      </iframe>
+
+      <p style="color:#ddd;margin-top:10px;font-size:13px">
+        Please verify the exact shop pin on the map.
+      </p>
+
+      <a class="btn" style="margin-top:15px"
+      href="https://www.google.com/maps/search/?api=1&query=Thiruppatur+Road+Devakottai+Tamil+Nadu+India"
+      target="_blank" rel="noopener">📍 Open Directions</a>
+    </div>
+
+  </div>
 </section>
 
-
+</main>
 
 <footer>
-
-    <h2>🎨 VM TRADERS</h2>
-
-    <p>Every Colour Has A Story!</p>
-
-    <p>
-        Quality Paints | Beautiful Colours | Great Offers
-    </p>
-
-    <p>
-        © 2026 VM Traders. All Rights Reserved.
-    </p>
-
+  <strong>VM TRADERS 🎨</strong>
+  <p>Every Colour Has A Story!</p>
+  <p>Quality Paints · Beautiful Colours · Great Offers</p>
+  <p>© 2026 VM Traders. All Rights Reserved.</p>
 </footer>
 
-
-
 <a class="whatsapp"
-href="https://wa.me/919442046807?text=Hello%20VM%20Traders%2C%20I%20am%20interested%20in%20your%20paint%20products."
-target="_blank">
-    WhatsApp Us 💬
+href="https://wa.me/919442046807"
+target="_blank" rel="noopener">
+💬 WhatsApp Us
 </a>
 
-
-
 <script>
-
 function order(productName) {
-
-    let message = "Hello VM Traders! I am interested in " + productName + ". Please share the price and details.";
-
-    let url = "https://wa.me/919442046807?text=" +
-              encodeURIComponent(message);
-
-    window.open(url, "_blank");
+  const message = "Hello VM Traders! I am interested in " + productName + ". Please share the price and details.";
+  window.open(
+    "https://wa.me/919442046807?text=" + encodeURIComponent(message),
+    "_blank"
+  );
 }
 
-function searchProducts() {
+const searchInput = document.getElementById("search");
 
-    let searchValue =
-    document.getElementById("search").value.toLowerCase();
+searchInput.addEventListener("input", function() {
+  const value = this.value.trim().toLowerCase();
+  const cards = document.querySelectorAll(".product-card");
+  let visible = 0;
 
-    let products =
-    document.querySelectorAll(".product");
+  cards.forEach(card => {
+    const match = card.dataset.name.includes(value);
+    card.style.display = match ? "" : "none";
+    if (match) visible++;
+  });
 
-    products.forEach(function(product) {
+  document.getElementById("noResults").style.display =
+    visible ? "none" : "block";
+});
 
-        let name =
-        product.querySelector("h3").innerText.toLowerCase();
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add("show");
+      observer.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.12 });
 
-        if(name.includes(searchValue)) {
-            product.style.display = "";
-        } else {
-            product.style.display = "none";
-        }
-
-    });
-
-}
-
+document.querySelectorAll(".reveal").forEach(el => {
+  observer.observe(el);
+});
 </script>
 
 </body>
